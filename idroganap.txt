@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LUTRINA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+            scroll-behavior: smooth;
+
+            font-family: Arial, sans-serif;
+
+        }
+
+        body {
+
+            background-color: #fdf6f0;
+
+            color: #333;
+
+        }
+
+        /* Opening Slide */
+
+        .hero {
+
+            height: 100vh;
+
+            background: linear-gradient(rgba(244, 241, 241, 0.7), rgba(55, 130, 68, 0.7)),
+
+                        url('https://es.churchpop.com/content/images/wordpress/2019/05/Imagen-3-7.jpg://images.unsplash.com/photo--a799a3a84bf7');
+
+            background-size: cover;
+
+            background-position: center;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-direction: column;
+
+            text-align: center;
+
+            color: white;
+
+        }
+
+        .hero h1 {
+
+            font-size: 3em;
+
+            margin-bottom: 10px;
+
+        }
+
+        .hero p {
+
+            font-size: 1.5em;
+
+            margin-bottom: 20px;
+
+        }
+
+        .btn {
+
+            padding: 12px 25px;
+
+            background-color: white;
+
+            color: #008b2c;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-radius: 25px;
+
+            transition: 0.3s;
+
+        }
+
+        .btn:hover {
+
+            background-color: #ffd700;
+
+            color: black;
+
+        }
+
+        header {
+
+            background-color: #2eb3e3;
+
+            color: white;
+
+            padding: 20px;
+
+            text-align: center;
+
+        }
+
+        section {
+
+            padding: 30px 20px;
+
+            margin: 20px;
+
+            background: white;
+
+            border-radius: 8px;
+
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+
+        }
+
+        h2 {
+
+            color: #6dcca3;
+
+            margin-bottom: 15px;
+
+        }
+
+        ul {
+
+            line-height: 1.8;
+
+        }
+
+        footer {
+
+            text-align: center;
+
+            padding: 15px;
+
+            background-color: #065b1b;
+
+            color: white;
+
+            margin-top: 20px;
+
+        }
+</style>
+</head>
+<body>
+<!-- Opening Slide -->
+<div class="hero">
+<h1>LUTRINA </h1>
+<p>TRIDUO 3 Days Celebration</p>
+<a href="#content" class="btn">View Event Details</a>
+</div>
+<div id="content">
+<header>
+<h1>3 Days Celebration Program</h1>
+</header>
+<section>
+<h2>📅 TRIDUO</h2>
+<ul>
+<li><strong>DAY 1:</strong> Bisita gang dulo</li>
+<li><strong>DAY 2:</strong> Bisita gang arku</li>
+<li><strong>DAY 3:</strong> Bisita gang buked</li>
+</ul>
+</section>
+<section>
+<h2>🎉 May 15 - Pista</h2>
+<ul>
+<li>MISA</li>
+<li>PRUSISYON</li>
+<li>ALAY BULAKLAK</li>
+<li>RAFFlE</li>
+</ul>
+</section>
+<section>
+<h2>🎪 MAY 17 - Youth Camp </h2>
+<p><strong>MORNING:</strong> MISA (ALAY BULAKLAK)</p>
+<p><strong>YOUTH CAMP:</strong> (Tentative Venue)</p>
+<h3>🕒 CALL TIME</h3>
+<ul>
+<li>11:30 AM – ORGANIZERS</li>
+<li>12:30 PM – DAPAT NAKAGAYAK NA</li>
+<li>1:00 PM - 5:00 PM – PROGRAM START</li>
+</ul>
+</section>
+<section>
+<h2>📌 MAY 17 PROGRAM (1PM - 3PM)</h2>
+<ul>
+<li>HOST – .Aifa</li>
+<li>OPENING PRAYER –  Kengkeng</li>
+<li>GOSPEL – Julie</li>
+<li>SHAREING – Jive</li>
+<li>OPENING MESSAGE – Lola Get</li>
+<li>INTRO SPEAKER 1. – Mahal Ko</li>
+<li>SPEAKER 1. – Chuy (Liturgy Matters)</li>
+<li>PROCESSING ACTIVITY – Sharing is Caring</li>
+<li>INTRO SPEAKER 2. – Topi</li>
+<li>SPEAKER 2. – Rev (Youth Concern)</li>
+<li>PROCESSING ACTIVITY  – Group Activity</li>
+</ul>
+<h3>🍪 MIRYENDA TIME </h3>
+<p>AFTER MIRYENDA – Laro ng Lahi(awarding)</p>
+<h3> (3:30PM - 5:00PM)</h3>
+<ul>
+<li>Closing Message – Nikol</li>
+<li>Closing Prayer – Be</li>
+</ul>
+</section>
+<section>
+<h2>📝 Preparations Before May 15 & 17</h2>
+<ul>
+<li>Banderitas</li>
+<li>Gagawa ng Invitation (Maraming Letters)</li>
+</ul>
+</section>
+<footer>
+<p>The End - See You There! 🎊</p>
+</footer>
+ 
